@@ -108,8 +108,8 @@ Currently developing expertise in **DevSecOps, Application Security and Software
 
 Interested in offensive security, vulnerability research, threat detection and digital forensics.
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
-[![HackerLab](https://img.shields.io/badge/HackerLab-181717?style=for-the-badge&logo=hackthebox&logoColor=white)](https://codeby.games/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/0xNiexxe)
+[![HackerLab](https://img.shields.io/badge/HackerLab-181717?style=for-the-badge&logo=hackthebox&logoColor=white)](https://hackerlab.pro/users/Niexxe)
 
 ---
 
